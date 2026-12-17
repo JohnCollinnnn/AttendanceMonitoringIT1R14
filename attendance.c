@@ -7,6 +7,7 @@
               James Kyle Claridad
               Hadji Kim Macasarte
               Carlyn Dagamac
+              John Collin Ebajay
 
   DESCRIPTION:
   Records student attendance in a plain text file. New records are APPENDED
@@ -63,6 +64,7 @@ int main(void)
 {
     int choice;   /* stores the menu option entered by the user */
 
+/*=========================JEFSON==============================*/
     printf("==========================================\n");
     printf("   ATTENDANCE MONITORING SYSTEM  (C)      \n");
     printf("==========================================\n");
@@ -174,6 +176,9 @@ int isLeapYear(int year)
   INPUT    : date string
   OUTPUT   : 1 if valid, 0 if invalid
 ==========================================================================*/
+
+/*=========================KYLE==============================*/
+
 int isValidDate(const char *date)
 {
     int year, month, day, i;
@@ -291,6 +296,7 @@ const char *getStatusText(char status)
 int loadRecords(char names[][NAME_LEN], char dates[][DATE_LEN],
                 char statuses[], int max)
 {
+    /*=========================HADJI==============================*/
     FILE *fp = fopen(FILE_NAME, "r");   /* "r" = read mode */
     char line[LINE_LEN];
     int total = 0;
@@ -467,7 +473,7 @@ void viewRecords(void)
     }
     printf("\nTotal records: %d\n", total);
 }
-
+/*=========================ERROL==============================*/
 /*==========================================================================
   FUNCTION : searchByName
   PURPOSE  : Sequentially searches every record for a name (or part of a
@@ -563,7 +569,7 @@ void viewByDate(void)
         printf("\nTotal records on %s: %d\n", date, matches);
     }
 }
-
+/*=========================CARLYN==============================*/
 /*==========================================================================
   FUNCTION : showSummary
   PURPOSE  : Counts Present/Late/Absent overall and for each student, then
